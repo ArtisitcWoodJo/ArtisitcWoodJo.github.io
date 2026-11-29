@@ -321,10 +321,8 @@ document.addEventListener("DOMContentLoaded", () => {
   function buildWhatsAppMessage(product) {
     let details = "";
     let finalPrice = product.price || 0;
-    let isCustomized = false;
 
     if (product.isDeskPlate) {
-      isCustomized = true;
       const engText = (document.getElementById("ppDeskEngravingDetails")?.value || "").trim();
       const hasBox = document.getElementById("ppDeskBoxToggle")?.checked || false;
       const boxFee = hasBox ? (product.boxFee || STORE_CONFIG.boxFee || 3) : 0;
@@ -346,7 +344,6 @@ document.addEventListener("DOMContentLoaded", () => {
       const engText = (document.getElementById("ppPuzzleEngravingText")?.value || "").trim();
       let engInfo = "";
       if (hasEng) {
-        isCustomized = true;
         const fee = STORE_CONFIG.engravingFee || 3;
         finalPrice += fee;
         engInfo = `\n✨ حفر ليزر مخصص (+${fee.toFixed(2)} ${CURRENCY}): "${engText || 'سيتم التنسيق بالواتساب'}"`;
@@ -356,18 +353,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const pageUrl = window.location.href;
 
-    let paymentInfo = "";
-    if (isCustomized) {
-      paymentInfo = `\n\n⚠️ *ملاحظة الدفع:* للقطع المصممة حسب الطلب (المخصصة)، يُشترط دفع عربون 10 دنانير مسبقاً عبر CliQ أو المحفظة الإلكترونية لبدء التجهيز، والمتبقي كاش عند الاستلام.`;
-    }
-
     const msg =
       `🔗 رابط المنتج:\n${pageUrl}\n\n` +
       (details ? `${details}\n\n` : "") +
       `💰 السعر: ${finalPrice.toFixed(2)} ${CURRENCY}\n` +
-      `🚚 التوصيل: داخل عمان 1 ${CURRENCY} / خارج عمان 2 ${CURRENCY}` +
-      paymentInfo +
-      `\n\n` +
+      `🚚 التوصيل: داخل عمان 1 ${CURRENCY} / خارج عمان 2 ${CURRENCY}\n\n` +
       `👤 الاسم الكريم:\n` +
       `📍 عنوان التوصيل (المدينة / المنطقة):\n` +
       `📞 رقم بديل (اختياري):`;
