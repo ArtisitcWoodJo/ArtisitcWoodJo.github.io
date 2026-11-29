@@ -458,7 +458,10 @@ document.addEventListener("DOMContentLoaded", () => {
         }
         const msg = buildWhatsAppMessage(product);
         const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
-        window.location.href = url;
+        // تأخير بسيط (150ms) لضمان إرسال حدث Lead للبكسل قبل الانتقال للواتساب
+        setTimeout(() => {
+          window.location.href = url;
+        }, 150);
       });
     }
 
