@@ -459,31 +459,16 @@ document.addEventListener("DOMContentLoaded", () => {
     // تعيين السعر الابتدائي
     refreshPrice();
 
-    // ربط زر الطلب
+    // ربط زر الطلب (يفتح الواتساب دائماً دون إجبار الزائر على تعبئة الحقل مسبقاً)
     const orderBtn = document.getElementById("ppOrderBtn");
     if (orderBtn) {
       orderBtn.addEventListener("click", () => {
-        // التحقق من إدخال تفاصيل الحفر للوحة المكتبية
-        if (product.isDeskPlate) {
-          const engText = document.getElementById("ppDeskEngravingDetails")?.value?.trim() || "";
-          if (!engText) {
-            document.getElementById("ppDeskEngravingDetails")?.focus();
-            const hint = document.querySelector(".pp-options-hint");
-            if (hint) {
-              hint.style.color = "#c0392b";
-              hint.style.fontWeight = "700";
-              setTimeout(() => {
-                hint.style.color = "";
-                hint.style.fontWeight = "";
-              }, 2500);
-            }
-            return;
-          }
+        if (typeof fbq === "function") {
+          fbq("track", "Lead", { content_name: product.title, currency: "JOD" });
         }
-
         const msg = buildWhatsAppMessage(product);
         const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`;
-        window.open(url, "_blank");
+        window.location.href = url;
       });
     }
 
