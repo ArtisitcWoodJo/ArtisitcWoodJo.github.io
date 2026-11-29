@@ -480,6 +480,29 @@ document.addEventListener("DOMContentLoaded", () => {
     const contentEl = document.getElementById("productPageContent");
     if (loadingEl) loadingEl.style.display = "none";
     if (contentEl) contentEl.style.display = "block";
+
+    // تتبع مشاهدة المنتج في Meta Pixel
+    if (typeof fbq === "function") {
+      fbq("track", "ViewContent", {
+        content_name: product.title,
+        content_ids: [product.sku || product.id || product.slug],
+        content_type: "product",
+        value: product.price || 0,
+        currency: "JOD"
+      });
+    }
+
+    // تتبع نقرات الواتساب العائم أو زر التواصل بالهيدر كـ Lead
+    document.querySelectorAll(".floating-whatsapp-btn, .custom-bulk-header-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        if (typeof fbq === "function") {
+          fbq("track", "Lead", {
+            content_name: product.title,
+            currency: "JOD"
+          });
+        }
+      });
+    });
   }
 
   // ===== نقطة الدخول =====

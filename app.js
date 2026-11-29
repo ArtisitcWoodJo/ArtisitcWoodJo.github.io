@@ -977,4 +977,13 @@ document.addEventListener("DOMContentLoaded", () => {
   try { renderCategoriesShowcase(); } catch (err) { console.error("Error rendering showcase:", err); }
   try { renderCart(); } catch (err) { console.error("Error rendering cart:", err); }
   try { checkUrlProductLink(); } catch (err) { console.error("Error checking URL link:", err); }
+
+  // تتبع نقرات الواتساب العائم أو زر التواصل بالهيدر في Meta Pixel
+  document.querySelectorAll(".floating-whatsapp-btn, .custom-bulk-header-btn").forEach(btn => {
+    btn.addEventListener("click", () => {
+      if (typeof fbq === "function") {
+        fbq("track", "Lead", { content_name: document.title, currency: "JOD" });
+      }
+    });
+  });
 });
