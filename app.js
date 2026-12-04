@@ -168,9 +168,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const subtotal = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
     const grandTotal = subtotal + fee;
 
-    // حساب العربون المطلوب: 10 دنانير على الأقل لأي عمل مخصص
+    // حساب العربون المطلوب: 5 دنانير على الأقل لأي عمل مخصص
     const customItemsCount = cart.filter(i => i.isDeskPlate || i.hasEngraving).reduce((sum, i) => sum + i.qty, 0);
-    const minDeposit = customItemsCount > 0 ? Math.max(10.0, 10.0 * customItemsCount) : 0;
+    const minDeposit = customItemsCount > 0 ? Math.max(5.0, 5.0 * customItemsCount) : 0;
     const upfrontDeposit = Math.min(subtotal, minDeposit);
     const remainingCod = (subtotal - upfrontDeposit) + fee;
 
@@ -835,9 +835,9 @@ document.addEventListener("DOMContentLoaded", () => {
     const subtotal = cart.reduce((acc, item) => acc + (item.price * item.qty), 0);
     const grandTotal = subtotal + deliveryFee;
 
-    // حساب العربون (10 دنانير على الأقل للعمل المخصص)
+    // حساب العربون (5 دنانير على الأقل للعمل المخصص)
     const customItemsCount = cart.filter(i => i.isDeskPlate || i.hasEngraving).reduce((sum, i) => sum + i.qty, 0);
-    const minDeposit = customItemsCount > 0 ? Math.max(10.0, 10.0 * customItemsCount) : 0;
+    const minDeposit = customItemsCount > 0 ? Math.max(5.0, 5.0 * customItemsCount) : 0;
     const upfrontDeposit = Math.min(subtotal, minDeposit);
     const remainingCod = (subtotal - upfrontDeposit) + deliveryFee;
 
@@ -851,7 +851,7 @@ document.addEventListener("DOMContentLoaded", () => {
       grandTotal,
       upfrontDeposit,
       remainingCod,
-      paymentMethod: "عربون (10 د.أ على الأقل) عبر CliQ + متبقي كاش عند الاستلام",
+      paymentMethod: "عربون (5 د.أ على الأقل) عبر CliQ + متبقي كاش عند الاستلام",
       date: new Date().toISOString()
     };
 
@@ -902,7 +902,7 @@ document.addEventListener("DOMContentLoaded", () => {
       `💰 *المجموع الكلي للطلب: ${grandTotal.toFixed(2)} ${CURRENCY}*\n\n` +
       `━━━━━━━━━━━━━━━━━━━━\n` +
       `⚠️ *سياسة دفع العمل المخصص:*\n` +
-      `💳 *عربون التفصيل المطلوب تحويله مسبقاً (10 دنانير على الأقل عبر CliQ / المحفظة):* ${upfrontDeposit.toFixed(2)} ${CURRENCY}\n` +
+      `💳 *عربون التفصيل المطلوب تحويله مسبقاً (5 دنانير على الأقل عبر CliQ / المحفظة):* ${upfrontDeposit.toFixed(2)} ${CURRENCY}\n` +
       `   • (سيتم تزويدك برقم الـ CliQ فوراً لبدء تفصيل اللوحة بالاسم والشعار)\n` +
       `💵 *المتبقي كاش عند الاستلام:* ${remainingCod.toFixed(2)} ${CURRENCY}\n` +
       `━━━━━━━━━━━━━━━━━━━━`;
