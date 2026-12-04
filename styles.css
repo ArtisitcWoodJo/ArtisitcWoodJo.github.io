@@ -1,28 +1,28 @@
 /* ==========================================
-   MADEFORU JO - متجر الهدايا والمصنوعات المخصصة
+   ARTISTIC WOOD JO - متجر الهدايا والمصنوعات الخشبية المخصصة
    تصميم حديث وداعم للغة العربية بالكامل (RTL)
    ========================================== */
 
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --wood-dark: #2A1A22;
-  --wood-warm: #6B2940;
-  --wood-amber: #8F415C;
-  --wood-light: #DEABB8;
-  --cream-bg: #FAF5F2;
+  --wood-dark: #2B1D14;
+  --wood-warm: #6E4228;
+  --wood-amber: #A86434;
+  --wood-light: #DFC3A8;
+  --cream-bg: #FAF7F2;
   --card-bg: #FFFFFF;
-  --brand-primary: #8F415C;
-  --brand-hover: #733047;
-  --brand-tint: #FDF1F4;
+  --brand-primary: #8C4E27;
+  --brand-hover: #6E3B1B;
+  --brand-tint: #F9F2EC;
   --forest-green: #2E5339;
   --forest-light: #EBF2EC;
-  --text-primary: #2C2025;
-  --text-secondary: #6B5B63;
-  --border-subtle: #EBE0DA;
-  --shadow-sm: 0 2px 8px rgba(42, 26, 34, 0.06);
-  --shadow-md: 0 8px 24px rgba(42, 26, 34, 0.09);
-  --shadow-lg: 0 16px 40px rgba(42, 26, 34, 0.13);
+  --text-primary: #261C15;
+  --text-secondary: #6B5B4E;
+  --border-subtle: #E8DDD3;
+  --shadow-sm: 0 2px 8px rgba(43, 29, 20, 0.06);
+  --shadow-md: 0 8px 24px rgba(43, 29, 20, 0.09);
+  --shadow-lg: 0 16px 40px rgba(43, 29, 20, 0.13);
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;

@@ -1,5 +1,5 @@
 ﻿// ==========================================
-// MADEFORU JO - قائمة المنتجات والإعدادات
+// ARTISTIC WOOD JO - قائمة المنتجات والإعدادات
 // مشغل نجارة حرفية وهدايا مخصصة — خشب زان طبيعي وحفر ليزر
 // ==========================================
 
@@ -9,11 +9,11 @@ const STORE_CONFIG = {
   currency: "د.أ",
   deliveryAmman: 1.0,      // أجرة التوصيل داخل عمان: 1 دينار
   deliveryOutside: 2.0,    // أجرة التوصيل خارج عمان (باقي المحافظات): 2 دينار
-  whatsappNumber: "962789423717",
-  logo: "images/MadeForU Logo Trans.png",
-  favicon: "images/MadeForU Logo.png",
-  instagramUrl: "https://www.instagram.com/madeforu.jo/",
-  facebookUrl: "https://www.facebook.com/madeforu.jo1",
+  whatsappNumber: "962795671155",
+  logo: "",
+  favicon: "",
+  instagramUrl: "https://www.instagram.com/artistic.wood.jo/",
+  facebookUrl: "https://www.facebook.com/Artistic.Wood.Jo",
 
   // رسم صندوق الإهداء الفاخر
   boxFee: 3.0,

@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
   if (yearEl) yearEl.textContent = new Date().getFullYear();
 
   const CURRENCY = STORE_CONFIG.currency || "د.أ";
-  const WA_NUMBER = STORE_CONFIG.whatsappNumber || "962789423717";
+  const WA_NUMBER = STORE_CONFIG.whatsappNumber || "962795671155";
 
   // ===== قراءة slug من URL =====
   function getSlugFromUrl() {
@@ -376,7 +376,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const ogImg = document.querySelector('meta[property="og:image"]');
     if (ogTitle) ogTitle.setAttribute("content", `${product.title} | Artistic Wood Jo`);
     if (ogDesc) ogDesc.setAttribute("content", product.shortDesc || "");
-    if (ogImg) ogImg.setAttribute("content", `https://madeforu-jo.github.io/${product.image || ""}`);
+    if (ogImg) ogImg.setAttribute("content", `https://Artistic Wood Jo-jo.github.io/${product.image || ""}`);
 
     // Breadcrumb
     const catDef = STORE_CATEGORIES.find(c => c.id === product.categorySlug);

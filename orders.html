@@ -50,9 +50,8 @@
   <div class="header">
     <div class="header-container">
       <a href="index.html" class="brand">
-        <img src="images/MadeForU Logo Trans.png" alt="Artistic Wood Jo Logo" class="brand-logo" onerror="this.style.display='none'; document.getElementById('fallbackIcon').style.display='flex';" style="height: 48px; width: 48px; object-fit: contain;">
-        <div class="brand-icon" id="fallbackIcon" style="display: none;">🎁</div>
-        <div class="brand-title">MadeForU — سجل الطلبات</div>
+                <div class="brand-icon" id="fallbackIcon" style="display: none;">🎁</div>
+        <div class="brand-title">Artistic Wood Jo — سجل الطلبات</div>
       </a>
       <a href="index.html" class="cart-btn" style="text-decoration: none;">&rarr; العودة للمتجر</a>
     </div>
@@ -80,7 +79,7 @@
       const ordersList = document.getElementById("ordersList");
       const clearBtn = document.getElementById("clearOrdersBtn");
       const orders = JSON.parse(
-        localStorage.getItem("madeforu_orders") ||
+        localStorage.getItem("Artistic Wood Jo_orders") ||
         localStorage.getItem("puzzleme_orders") ||
         "[]"
       );
@@ -155,7 +154,7 @@
 
       clearBtn.addEventListener("click", () => {
         if (confirm("هل أنت متأكد من رغبتك في مسح سجل الطلبات؟")) {
-          localStorage.removeItem("madeforu_orders");
+          localStorage.removeItem("Artistic Wood Jo_orders");
           localStorage.removeItem("puzzleme_orders");
           location.reload();
         }

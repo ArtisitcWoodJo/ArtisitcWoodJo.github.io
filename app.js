@@ -1,5 +1,5 @@
 ﻿// ==========================================
-// MADEFORU JO - وظائف المتجر وسلة الشراء
+// ARTISTIC WOOD JO - وظائف المتجر وسلة الشراء
 // دعم لوحات المكاتب من خشب الزان الطبيعي الصلب + البازل الفنية
 // حفر ليزر مخصص للوجهين (الاسم، الوظيفة، الشعار، وإهداء الوجه الخلفي) + خيار صندوق الإهداء (3 د.أ)
 // ==========================================
@@ -11,7 +11,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   // الحالة العامة مع التوافق التراجعي لبيانات السلة والطلبات
   let cart = JSON.parse(
-    localStorage.getItem("madeforu_cart") ||
+    localStorage.getItem("Artistic Wood Jo_cart") ||
     localStorage.getItem("puzzleme_cart") ||
     "[]"
   );
@@ -205,8 +205,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <a href="${cat.page}" class="category-card">
         <div class="category-card-img-wrap">
           <span class="category-card-badge">${cat.badge}</span>
-          <img class="category-card-img" src="${cat.image}" alt="${cat.name}" loading="lazy" onerror="this.src='images/MadeForU Logo Trans.png'">
-        </div>
+                  </div>
         <div class="category-card-body">
           <div class="category-card-title-row">
             <h3 class="category-card-title">${cat.icon} ${cat.name}</h3>
@@ -308,8 +307,7 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="product-card" data-slug="${item.slug}">
         <div class="product-img-wrap">
           ${item.badge ? `<span class="card-badge">${item.badge}</span>` : ""}
-          <img class="product-img" src="${item.image}" alt="${item.title}" loading="lazy" onerror="this.src='images/MadeForU Logo Trans.png'">
-        </div>
+                  </div>
         <div class="product-body">
           <div class="product-category">
             <span>${item.category}</span>
@@ -686,7 +684,7 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   function saveCart() {
-    localStorage.setItem("madeforu_cart", JSON.stringify(cart));
+    localStorage.setItem("Artistic Wood Jo_cart", JSON.stringify(cart));
     localStorage.setItem("puzzleme_cart", JSON.stringify(cart));
   }
 
@@ -754,18 +752,17 @@ document.addEventListener("DOMContentLoaded", () => {
 
       return `
         <div class="cart-item">
-          <img src="${item.image}" alt="${item.title}" onerror="this.src='images/MadeForU Logo Trans.png'">
-          <div class="cart-item-info">
+                    <div class="cart-item-info">
             <div class="cart-item-title">${item.title}</div>
             ${customDetailsHtml}
             <div class="cart-item-price" style="margin-top:0.35rem;">${item.price.toFixed(2)} ${CURRENCY}</div>
             <div class="cart-qty-ctrl">
-              <button class="qty-btn" onclick="window.madeforuUpdateQty('${item.cartItemId}', -1)">-</button>
+              <button class="qty-btn" onclick="window.Artistic Wood JoUpdateQty('${item.cartItemId}', -1)">-</button>
               <span class="qty-num">${item.qty}</span>
-              <button class="qty-btn" onclick="window.madeforuUpdateQty('${item.cartItemId}', 1)">+</button>
+              <button class="qty-btn" onclick="window.Artistic Wood JoUpdateQty('${item.cartItemId}', 1)">+</button>
             </div>
           </div>
-          <button class="cart-item-remove" onclick="window.madeforuRemoveItem('${item.cartItemId}')" title="حذف">&times;</button>
+          <button class="cart-item-remove" onclick="window.Artistic Wood JoRemoveItem('${item.cartItemId}')" title="حذف">&times;</button>
         </div>
       `;
     }).join("");
@@ -776,8 +773,8 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // ربط الدوال مع النطاق العام
-  window.madeforuUpdateQty = updateQty;
-  window.madeforuRemoveItem = removeFromCart;
+  window.Artistic Wood JoUpdateQty = updateQty;
+  window.Artistic Wood JoRemoveItem = removeFromCart;
   window.puzzleUpdateQty = updateQty;
   window.puzzleRemoveItem = removeFromCart;
 
@@ -856,12 +853,12 @@ document.addEventListener("DOMContentLoaded", () => {
     };
 
     const existingOrders = JSON.parse(
-      localStorage.getItem("madeforu_orders") ||
+      localStorage.getItem("Artistic Wood Jo_orders") ||
       localStorage.getItem("puzzleme_orders") ||
       "[]"
     );
     existingOrders.push(orderData);
-    localStorage.setItem("madeforu_orders", JSON.stringify(existingOrders));
+    localStorage.setItem("Artistic Wood Jo_orders", JSON.stringify(existingOrders));
     localStorage.setItem("puzzleme_orders", JSON.stringify(existingOrders));
 
     // صياغة رسالة الواتساب بدقة واحترافية
