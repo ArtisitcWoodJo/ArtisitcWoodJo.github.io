@@ -1,4 +1,4 @@
-/* ==========================================
+﻿/* ==========================================
    ARTISTIC WOOD JO - متجر الهدايا والمصنوعات الخشبية المخصصة
    تصميم حديث وداعم للغة العربية بالكامل (RTL)
    ========================================== */
@@ -6,23 +6,23 @@
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
 
 :root {
-  --wood-dark: #2B1D14;
-  --wood-warm: #6E4228;
-  --wood-amber: #A86434;
-  --wood-light: #DFC3A8;
-  --cream-bg: #FAF7F2;
+  --wood-dark: #4A2508;
+  --wood-warm: #D97706;
+  --wood-amber: #F59E0B;
+  --wood-light: #FDE68A;
+  --cream-bg: #FFFBEB;
   --card-bg: #FFFFFF;
-  --brand-primary: #8C4E27;
-  --brand-hover: #6E3B1B;
-  --brand-tint: #F9F2EC;
+  --brand-primary: #EA580C;
+  --brand-hover: #C2410C;
+  --brand-tint: #FEF3C7;
   --forest-green: #2E5339;
   --forest-light: #EBF2EC;
-  --text-primary: #261C15;
-  --text-secondary: #6B5B4E;
-  --border-subtle: #E8DDD3;
-  --shadow-sm: 0 2px 8px rgba(43, 29, 20, 0.06);
-  --shadow-md: 0 8px 24px rgba(43, 29, 20, 0.09);
-  --shadow-lg: 0 16px 40px rgba(43, 29, 20, 0.13);
+  --text-primary: #291808;
+  --text-secondary: #785535;
+  --border-subtle: #FDE68A;
+  --shadow-sm: 0 2px 8px rgba(217, 119, 6, 0.08);
+  --shadow-md: 0 8px 24px rgba(217, 119, 6, 0.12);
+  --shadow-lg: 0 16px 40px rgba(217, 119, 6, 0.16);
   --radius-sm: 8px;
   --radius-md: 14px;
   --radius-lg: 20px;
@@ -155,7 +155,7 @@ body {
 
 /* HERO SECTION */
 .hero {
-  background: linear-gradient(135deg, rgba(61, 22, 35, 0.94) 0%, rgba(143, 65, 92, 0.90) 100%),
+  background: linear-gradient(135deg, rgba(61, 22, 35, 0.94) 0%, rgba(234, 88, 12, 0.90) 100%),
               radial-gradient(circle at top right, rgba(254, 245, 240, 0.15), transparent 50%);
   color: #fff;
   text-align: center;
@@ -2116,7 +2116,7 @@ body {
   display: inline-block;
   background: var(--brand-tint);
   color: var(--brand-primary);
-  border: 1px solid rgba(143, 65, 92, 0.2);
+  border: 1px solid rgba(234, 88, 12, 0.2);
   padding: 0.35rem 1rem;
   border-radius: 999px;
   font-size: 0.85rem;
@@ -2176,7 +2176,7 @@ body {
   position: absolute;
   top: 0.75rem;
   right: 0.75rem;
-  background: rgba(42, 26, 34, 0.85);
+  background: rgba(217, 119, 6, 0.85);
   backdrop-filter: blur(4px);
   color: #fff;
   font-size: 0.75rem;
@@ -2228,7 +2228,7 @@ body {
   padding: 0.65rem 1rem;
   border-radius: var(--radius-sm);
   transition: var(--transition);
-  border: 1px solid rgba(143, 65, 92, 0.2);
+  border: 1px solid rgba(234, 88, 12, 0.2);
 }
 .category-card:hover .category-card-btn {
   background: var(--brand-primary);
@@ -2237,7 +2237,7 @@ body {
 
 /* CATEGORY PAGE HERO */
 .category-page-hero {
-  background: linear-gradient(135deg, #2A1A22 0%, #4D1A2E 50%, #6B2940 100%);
+  background: linear-gradient(135deg, #4A2508 0%, #4D1A2E 50%, #D97706 100%);
   color: #fff;
   padding: 2.75rem 1.5rem;
   text-align: center;
