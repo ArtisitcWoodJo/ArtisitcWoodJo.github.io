@@ -1,6 +1,6 @@
-// ==========================================
+﻿// ==========================================
 // PRODUCT PAGE JS — product.js
-// صفحة المنتج المنفردة — مشغل MadeForU
+// صفحة المنتج المنفردة — مشغل Artistic Wood Jo
 // يقرأ slug من URL ويعرض بيانات المنتج من products.js
 // ==========================================
 
@@ -370,11 +370,11 @@ document.addEventListener("DOMContentLoaded", () => {
     selectedProduct = product;
 
     // العنوان والـ meta
-    document.title = `${product.title} | MadeForU`;
+    document.title = `${product.title} | Artistic Wood Jo`;
     const ogTitle = document.querySelector('meta[property="og:title"]');
     const ogDesc = document.querySelector('meta[property="og:description"]');
     const ogImg = document.querySelector('meta[property="og:image"]');
-    if (ogTitle) ogTitle.setAttribute("content", `${product.title} | MadeForU`);
+    if (ogTitle) ogTitle.setAttribute("content", `${product.title} | Artistic Wood Jo`);
     if (ogDesc) ogDesc.setAttribute("content", product.shortDesc || "");
     if (ogImg) ogImg.setAttribute("content", `https://madeforu-jo.github.io/${product.image || ""}`);
 
