@@ -205,7 +205,8 @@ document.addEventListener("DOMContentLoaded", () => {
       <a href="${cat.page}" class="category-card">
         <div class="category-card-img-wrap">
           <span class="category-card-badge">${cat.badge}</span>
-                  </div>
+          <img class="category-card-img" src="${cat.image}" alt="${cat.name}" loading="lazy" onerror="this.style.display='none'">
+        </div>
         <div class="category-card-body">
           <div class="category-card-title-row">
             <h3 class="category-card-title">${cat.icon} ${cat.name}</h3>
@@ -307,7 +308,8 @@ document.addEventListener("DOMContentLoaded", () => {
       <div class="product-card" data-slug="${item.slug}">
         <div class="product-img-wrap">
           ${item.badge ? `<span class="card-badge">${item.badge}</span>` : ""}
-                  </div>
+          <img class="product-img" src="${item.image}" alt="${item.title}" loading="lazy" onerror="this.style.display='none'">
+        </div>
         <div class="product-body">
           <div class="product-category">
             <span>${item.category}</span>
@@ -752,7 +754,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
       return `
         <div class="cart-item">
-                    <div class="cart-item-info">
+          <img src="${item.image}" alt="${item.title}" onerror="this.style.display='none'">
+          <div class="cart-item-info">
             <div class="cart-item-title">${item.title}</div>
             ${customDetailsHtml}
             <div class="cart-item-price" style="margin-top:0.35rem;">${item.price.toFixed(2)} ${CURRENCY}</div>
