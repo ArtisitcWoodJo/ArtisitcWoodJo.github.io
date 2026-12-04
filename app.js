@@ -757,12 +757,12 @@ document.addEventListener("DOMContentLoaded", () => {
             ${customDetailsHtml}
             <div class="cart-item-price" style="margin-top:0.35rem;">${item.price.toFixed(2)} ${CURRENCY}</div>
             <div class="cart-qty-ctrl">
-              <button class="qty-btn" onclick="window.Artistic Wood JoUpdateQty('${item.cartItemId}', -1)">-</button>
+              <button class="qty-btn" onclick="window.madeforuUpdateQty('${item.cartItemId}', -1)">-</button>
               <span class="qty-num">${item.qty}</span>
-              <button class="qty-btn" onclick="window.Artistic Wood JoUpdateQty('${item.cartItemId}', 1)">+</button>
+              <button class="qty-btn" onclick="window.madeforuUpdateQty('${item.cartItemId}', 1)">+</button>
             </div>
           </div>
-          <button class="cart-item-remove" onclick="window.Artistic Wood JoRemoveItem('${item.cartItemId}')" title="حذف">&times;</button>
+          <button class="cart-item-remove" onclick="window.madeforuRemoveItem('${item.cartItemId}')" title="حذف">&times;</button>
         </div>
       `;
     }).join("");
@@ -773,8 +773,8 @@ document.addEventListener("DOMContentLoaded", () => {
   }
 
   // ربط الدوال مع النطاق العام
-  window.Artistic Wood JoUpdateQty = updateQty;
-  window.Artistic Wood JoRemoveItem = removeFromCart;
+  window.madeforuUpdateQty = updateQty;
+  window.madeforuRemoveItem = removeFromCart;
   window.puzzleUpdateQty = updateQty;
   window.puzzleRemoveItem = removeFromCart;
 
